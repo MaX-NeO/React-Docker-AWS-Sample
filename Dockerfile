@@ -15,6 +15,8 @@ WORKDIR /app
 
 # Copy package.json and install deps
 COPY package.json package-lock.json* ./
+
+Run npm i npm@latest -g
 RUN npm install
 
 # Copy source code and build
